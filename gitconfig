@@ -6,7 +6,7 @@
 	format = ssh
 [gpg "ssh"]
 	allowedSignersFile = ~/.ssh/allowed_signers
-	program = "/opt/1Password/op-ssh-sign"
+	program = "/Applications/1Password.app/Contents/MacOS/op-ssh-sign"
 [pull]
 	rebase = true
 	ff = only
